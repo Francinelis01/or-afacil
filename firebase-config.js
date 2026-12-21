@@ -1,6 +1,3 @@
-// Cole aqui os dados do seu projeto Firebase.
-// Onde achar: Firebase Console > Configurações do projeto (engrenagem) > Seus apps > Configuração do SDK.
-// Troque só o que está entre aspas. Não apague as vírgulas nem as chaves.
 const firebaseConfig = {
   apiKey: "AIzaSyAlOg-pK-4e4kjOddJv5AErxJnAycTcRH0",
   authDomain: "orcafaci.firebaseapp.com",
